@@ -1,0 +1,10 @@
+{
+  "tenants": [
+    "C_DEMO4"
+  ],
+  "configs": {
+    "genericMyAgendaUserCode": "MYGSRU80A01L736N",
+    "customMyAgendaUserCode": "MYGTVS01A15L736L",
+    "customMyAgendaUserEmail": "treviso.myagenda@myagenda.it"
+  }
+}

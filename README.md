@@ -1,1 +1,1 @@
-# dummy-initializer
+# myconfig-injector

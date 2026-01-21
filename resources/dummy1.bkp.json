@@ -1,0 +1,501 @@
+[
+    {
+        "id": "C_L407",
+        "ipa": "C_L407",
+        "context": "myintranet/C_L407",
+        "users": [
+            {
+                "identifier": "MYGSRU80A01L736N",
+                "provider": "myid",
+                "ipa": "C_L407",
+                "email": "user.myagenda@myagenda.it",
+                "firstName": "User",
+                "lastName": "Myagenda",
+                "gender": "M",
+                "spidCode": null,
+                "trustLevel": 0,
+                "roles": null,
+                "organizations": null,
+                "applications": null,
+                "fiscalCode": "MYGSRU80A01L736N"
+            },
+            {
+                "identifier": "MYGTVS01A15L736L",
+                "provider": "myidOperator",
+                "ipa": "C_L407",
+                "email": "treviso.myagenda@myagenda.it",
+                "firstName": "Treviso",
+                "lastName": "Myagenda",
+                "gender": "M",
+                "spidCode": null,
+                "trustLevel": 0,
+                "roles": null,
+                "organizations": null,
+                "applications": null,
+                "fiscalCode": "MYGTVS01A15L736L"
+            }
+        ]
+    },
+    {
+        "id": "C_DEMO4",
+        "ipa": "C_DEMO4",
+        "context": "myintranet/C_DEMO4",
+        "users": [
+            {
+                "identifier": "MYGSRU80A01L736N",
+                "provider": "myid",
+                "ipa": "C_DEMO4",
+                "email": "user.myagenda@myagenda.it",
+                "firstName": "User",
+                "lastName": "Myagenda",
+                "gender": "M",
+                "spidCode": null,
+                "trustLevel": 0,
+                "roles": null,
+                "organizations": null,
+                "applications": null,
+                "fiscalCode": "MYGSRU80A01L736N"
+            }
+        ]
+    },
+    {
+        "id": "C_L840",
+        "ipa": "C_L840",
+        "context": "myintranet/C_L840",
+        "users": [
+            {
+                "identifier": "MYGSRU80A01L736N",
+                "provider": "myid",
+                "ipa": "C_L840",
+                "email": "user.myagenda@myagenda.it",
+                "firstName": "User",
+                "lastName": "Myagenda",
+                "gender": "M",
+                "spidCode": null,
+                "trustLevel": 0,
+                "roles": null,
+                "organizations": null,
+                "applications": null,
+                "fiscalCode": "MYGSRU80A01L736N"
+            }
+        ]
+    },
+    {
+        "id": "C_B403",
+        "ipa": "C_B403",
+        "context": "myintranet/C_B403",
+        "users": [
+            {
+                "identifier": "MYGSRU80A01L736N",
+                "provider": "myid",
+                "ipa": "C_B403",
+                "email": "user.myagenda@myagenda.it",
+                "firstName": "User",
+                "lastName": "Myagenda",
+                "gender": "M",
+                "spidCode": null,
+                "trustLevel": 0,
+                "roles": null,
+                "organizations": null,
+                "applications": null,
+                "fiscalCode": "MYGSRU80A01L736N"
+            }
+        ]
+    },
+    {
+        "id": "C_D136",
+        "ipa": "C_D136",
+        "context": "myintranet/C_D136",
+        "users": [
+            {
+                "identifier": "MYGSRU80A01L736N",
+                "provider": "myid",
+                "ipa": "C_D136",
+                "email": "user.myagenda@myagenda.it",
+                "firstName": "User",
+                "lastName": "Myagenda",
+                "gender": "M",
+                "spidCode": null,
+                "trustLevel": 0,
+                "roles": null,
+                "organizations": null,
+                "applications": null,
+                "fiscalCode": "MYGSRU80A01L736N"
+            }
+        ]
+    },
+    {
+        "id": "C_I879",
+        "ipa": "C_I879",
+        "context": "myintranet/C_I879",
+        "users": [
+            {
+                "identifier": "MYGSRU80A01L736N",
+                "provider": "myid",
+                "ipa": "C_I879",
+                "email": "user.myagenda@myagenda.it",
+                "firstName": "User",
+                "lastName": "Myagenda",
+                "gender": "M",
+                "spidCode": null,
+                "trustLevel": 0,
+                "roles": null,
+                "organizations": null,
+                "applications": null,
+                "fiscalCode": "MYGSRU80A01L736N"
+            }
+        ]
+    },
+    {
+        "id": "C_L297",
+        "ipa": "C_L297",
+        "context": "myintranet/C_L297",
+        "users": [
+            {
+                "identifier": "MYGSRU80A01L736N",
+                "provider": "myid",
+                "ipa": "C_L297",
+                "email": "user.myagenda@myagenda.it",
+                "firstName": "User",
+                "lastName": "Myagenda",
+                "gender": "M",
+                "spidCode": null,
+                "trustLevel": 0,
+                "roles": null,
+                "organizations": null,
+                "applications": null,
+                "fiscalCode": "MYGSRU80A01L736N"
+            }
+        ]
+    },
+    {
+        "id": "C_A231",
+        "ipa": "C_A231",
+        "context": "myintranet/C_A231",
+        "users": [
+            {
+                "identifier": "MYGSRU80A01L736N",
+                "provider": "myid",
+                "ipa": "C_A231",
+                "email": "user.myagenda@myagenda.it",
+                "firstName": "User",
+                "lastName": "Myagenda",
+                "gender": "M",
+                "spidCode": null,
+                "trustLevel": 0,
+                "roles": null,
+                "organizations": null,
+                "applications": null,
+                "fiscalCode": "MYGSRU80A01L736N"
+            }
+        ]
+    },
+    {
+        "id": "C_M048",
+        "ipa": "C_M048",
+        "context": "myintranet/C_M048",
+        "users": [
+            {
+                "identifier": "MYGSRU80A01L736N",
+                "provider": "myid",
+                "ipa": "C_M048",
+                "email": "user.myagenda@myagenda.it",
+                "firstName": "User",
+                "lastName": "Myagenda",
+                "gender": "M",
+                "spidCode": null,
+                "trustLevel": 0,
+                "roles": null,
+                "organizations": null,
+                "applications": null,
+                "fiscalCode": "MYGSRU80A01L736N"
+            }
+        ]
+    },
+    {
+        "id": "C_G229",
+        "ipa": "C_G229",
+        "context": "myintranet/C_G229",
+        "users": [
+            {
+                "identifier": "MYGSRU80A01L736N",
+                "provider": "myid",
+                "ipa": "C_G229",
+                "email": "user.myagenda@myagenda.it",
+                "firstName": "User",
+                "lastName": "Myagenda",
+                "gender": "M",
+                "spidCode": null,
+                "trustLevel": 0,
+                "roles": null,
+                "organizations": null,
+                "applications": null,
+                "fiscalCode": "MYGSRU80A01L736N"
+            }
+        ]
+    },
+    {
+        "id": "C_H022",
+        "ipa": "C_H022",
+        "context": "myintranet/C_H022",
+        "users": [
+            {
+                "identifier": "MYGSRU80A01L736N",
+                "provider": "myid",
+                "ipa": "C_H022",
+                "email": "user.myagenda@myagenda.it",
+                "firstName": "User",
+                "lastName": "Myagenda",
+                "gender": "M",
+                "spidCode": null,
+                "trustLevel": 0,
+                "roles": null,
+                "organizations": null,
+                "applications": null,
+                "fiscalCode": "MYGSRU80A01L736N"
+            }
+        ]
+    },
+    {
+        "id": "C_F116",
+        "ipa": "C_F116",
+        "context": "myintranet/C_F116",
+        "users": [
+            {
+                "identifier": "MYGSRU80A01L736N",
+                "provider": "myid",
+                "ipa": "C_F116",
+                "email": "user.myagenda@myagenda.it",
+                "firstName": "User",
+                "lastName": "Myagenda",
+                "gender": "M",
+                "spidCode": null,
+                "trustLevel": 0,
+                "roles": null,
+                "organizations": null,
+                "applications": null,
+                "fiscalCode": "MYGSRU80A01L736N"
+            }
+        ]
+    },
+    {
+        "id": "C_B965",
+        "ipa": "C_B965",
+        "context": "myintranet/C_B965",
+        "users": [
+            {
+                "identifier": "MYGSRU80A01L736N",
+                "provider": "myid",
+                "ipa": "C_B965",
+                "email": "user.myagenda@myagenda.it",
+                "firstName": "User",
+                "lastName": "Myagenda",
+                "gender": "M",
+                "spidCode": null,
+                "trustLevel": 0,
+                "roles": null,
+                "organizations": null,
+                "applications": null,
+                "fiscalCode": "MYGSRU80A01L736N"
+            }
+        ]
+    },
+    {
+        "id": "C_L781",
+        "ipa": "C_L781",
+        "context": "myintranet/C_L781",
+        "users": [
+            {
+                "identifier": "MYGSRU80A01L736N",
+                "provider": "myid",
+                "ipa": "C_L781",
+                "email": "user.myagenda@myagenda.it",
+                "firstName": "User",
+                "lastName": "Myagenda",
+                "gender": "M",
+                "spidCode": null,
+                "trustLevel": 0,
+                "roles": null,
+                "organizations": null,
+                "applications": null,
+                "fiscalCode": "MYGSRU80A01L736N"
+            }
+        ]
+    },
+    {
+        "id": "C_B304",
+        "ipa": "C_B304",
+        "context": "myintranet/C_B304",
+        "users": [
+            {
+                "identifier": "MYGSRU80A01L736N",
+                "provider": "myid",
+                "ipa": "C_B304",
+                "email": "user.myagenda@myagenda.it",
+                "firstName": "User",
+                "lastName": "Myagenda",
+                "gender": "M",
+                "spidCode": null,
+                "trustLevel": 0,
+                "roles": null,
+                "organizations": null,
+                "applications": null,
+                "fiscalCode": "MYGSRU80A01L736N"
+            }
+        ]
+    },
+    {
+        "id": "C_H924",
+        "ipa": "C_H924",
+        "context": "myintranet/C_H924",
+        "users": [
+            {
+                "identifier": "MYGSRU80A01L736N",
+                "provider": "myid",
+                "ipa": "C_H924",
+                "email": "user.myagenda@myagenda.it",
+                "firstName": "User",
+                "lastName": "Myagenda",
+                "gender": "M",
+                "spidCode": null,
+                "trustLevel": 0,
+                "roles": null,
+                "organizations": null,
+                "applications": null,
+                "fiscalCode": "MYGSRU80A01L736N"
+            }
+        ]
+    },
+    {
+        "id": "C_F011",
+        "ipa": "C_F011",
+        "context": "myintranet/C_F011",
+        "users": [
+            {
+                "identifier": "MYGSRU80A01L736N",
+                "provider": "myid",
+                "ipa": "C_F011",
+                "email": "user.myagenda@myagenda.it",
+                "firstName": "User",
+                "lastName": "Myagenda",
+                "gender": "M",
+                "spidCode": null,
+                "trustLevel": 0,
+                "roles": null,
+                "organizations": null,
+                "applications": null,
+                "fiscalCode": "MYGSRU80A01L736N"
+            }
+        ]
+    },
+    {
+        "id": "C_A161",
+        "ipa": "C_A161",
+        "context": "myintranet/C_A161",
+        "users": [
+            {
+                "identifier": "MYGSRU80A01L736N",
+                "provider": "myid",
+                "ipa": "C_A161",
+                "email": "user.myagenda@myagenda.it",
+                "firstName": "User",
+                "lastName": "Myagenda",
+                "gender": "M",
+                "spidCode": null,
+                "trustLevel": 0,
+                "roles": null,
+                "organizations": null,
+                "applications": null,
+                "fiscalCode": "MYGSRU80A01L736N"
+            }
+        ]
+    },
+    {
+        "id": "C_F443",
+        "ipa": "C_F443",
+        "context": "myintranet/C_F443",
+        "users": [
+            {
+                "identifier": "MYGSRU80A01L736N",
+                "provider": "myid",
+                "ipa": "C_F443",
+                "email": "user.myagenda@myagenda.it",
+                "firstName": "User",
+                "lastName": "Myagenda",
+                "gender": "M",
+                "spidCode": null,
+                "trustLevel": 0,
+                "roles": null,
+                "organizations": null,
+                "applications": null,
+                "fiscalCode": "MYGSRU80A01L736N"
+            }
+        ]
+    },
+    {
+        "id": "C_C111",
+        "ipa": "C_C111",
+        "context": "myintranet/C_C111",
+        "users": [
+            {
+                "identifier": "MYGSRU80A01L736N",
+                "provider": "myid",
+                "ipa": "C_C111",
+                "email": "user.myagenda@myagenda.it",
+                "firstName": "User",
+                "lastName": "Myagenda",
+                "gender": "M",
+                "spidCode": null,
+                "trustLevel": 0,
+                "roles": null,
+                "organizations": null,
+                "applications": null,
+                "fiscalCode": "MYGSRU80A01L736N"
+            }
+        ]
+    },
+    {
+        "id": "C_A471",
+        "ipa": "C_A471",
+        "context": "myintranet/C_A471",
+        "users": [
+            {
+                "identifier": "MYGSRU80A01L736N",
+                "provider": "myid",
+                "ipa": "C_A471",
+                "email": "user.myagenda@myagenda.it",
+                "firstName": "User",
+                "lastName": "Myagenda",
+                "gender": "M",
+                "spidCode": null,
+                "trustLevel": 0,
+                "roles": null,
+                "organizations": null,
+                "applications": null,
+                "fiscalCode": "MYGSRU80A01L736N"
+            }
+        ]
+    },
+    {
+        "id": "C_L706",
+        "ipa": "C_L706",
+        "context": "myintranet/C_L706",
+        "users": [
+            {
+                "identifier": "MYGSRU80A01L736N",
+                "provider": "myid",
+                "ipa": "C_L706",
+                "email": "user.myagenda@myagenda.it",
+                "firstName": "User",
+                "lastName": "Myagenda",
+                "gender": "M",
+                "spidCode": null,
+                "trustLevel": 0,
+                "roles": null,
+                "organizations": null,
+                "applications": null,
+                "fiscalCode": "MYGSRU80A01L736N"
+            }
+        ]
+    }
+]

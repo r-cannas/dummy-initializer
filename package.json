@@ -1,0 +1,20 @@
+{
+  "name": "myprofile-registrator",
+  "version": "1.0.0",
+  "main": "getAuthToken.js",
+  "scripts": {
+    "start": "node dummyInitializer.js"
+  },
+  "type": "module",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "ajv": "^8.17.1",
+    "dotenv": "^16.5.0"
+  },
+  "devDependencies": {
+    "dotenv-cli": "^8.0.0"
+  }
+}
